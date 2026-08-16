@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pan-African Bitcoin Workspace Terminal
+
+A Next.js dashboard that monitors real-time Bitcoin blockchain statistics, regional fiat prices, and live ledger transaction streams. Built using public blockchain endpoints with no API keys required.
+
+## Features Built
+
+* **Network Status & Sat Matrix:** Tracks live block height, handles the countdown to the next halving, and converts local currencies into Satoshis (Sats).
+* **Pan-African Currency Engine:** Dynamically tracks local Bitcoin prices across multiple regions, including KES, ZMW, NGN, MWK, ZAR, NAD, UGX, and GHS.
+* **Sentiment Sandbox Simulator:** Analyzes daily market emotions via the Crypto Fear & Greed index and models purchase strategies based on market stability.
+* **Live WebSocket Whale Tracker:** Establishes a real-time data pipe to intercept unconfirmed transactions over 10 BTC moving on the network ledger.
+
+## Data Sources Used
+
+* **Coinbase API:** Live global spot price tracking and local currency mapping.
+* **Blockstream API:** Live block height and ledger progress metrics.
+* **Alternative.me API:** Daily market sentiment and momentum indexing.
+* **Blockchain.info Engine:** Live unconfirmed memory pool streaming via WebSockets.
+
+## Tech Stack
+
+* Next.js (App Router Architecture)
+* Tailwind CSS (Custom Dark Slate Theme)
+* Lucide React (Vector Graphic Asset Library)
 
 ## Getting Started
 
-First, run the development server:
-
+First, install the local project dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then, boot up the local development engine server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open http://localhost:3000 with your browser to see the running terminal application dashboard.
